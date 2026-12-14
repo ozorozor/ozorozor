@@ -1,1 +1,1 @@
-![Banner](./banner2.gif)
+![Banner](./2f554024258305e9796b429bcb8b5994.jpg)
